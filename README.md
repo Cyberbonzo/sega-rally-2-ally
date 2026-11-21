@@ -1,0 +1,13 @@
+# SEGA Rally 2 no ROG Ally
+
+Perfil de referência para jogar Nico SR2 com o Proton 11.0 no Bazzite. Use sua própria cópia de srally2.zip com o [projeto original](https://github.com/snicolast/SegaRally2Native). Compile no Windows e copie para o Ally o executável e as pastas de dados e recursos da mesma revisão. Adicione o executável à biblioteca Steam como jogo não Steam e selecione o Proton nas propriedades de compatibilidade. Antes de substituir uma compilação existente, faça uma cópia das pastas save e achievements e preserve o atalho e o prefixo Proton utilizados.
+
+## Atualização de 21/11/2026 — fe744af0
+
+A instalação passou da revisão 5b9b81e8 para fe744af0 do Nico SR2. A quinta pista de Practice, Forest, é um protótipo recuperado da ROM. A revisão corrige sombras e iluminação nessa pista, marcas dos pneus e efeitos de fogo e luz. A vibração acompanha piso, derrapagens e aterrissagens. O menu permite ampliar a distância de objetos até 250 m, mudar a posição do HUD e ativar telemetria UDP experimental. O projeto acrescentou FXAA nas GPUs sem DLSS e reduziu o custo da oclusão ambiente.
+
+No Ally, o atalho existente abriu em 1920×1080. O menu mostrou Very Easy, Special, km/h e 5/14 conquistas. Testei a largada em Forest com o Ford Escort WRC. A instalação foi conferida por SHA-256 (258 arquivos), com os 48 arquivos de save e configuração e os três arquivos de conquistas preservados durante a atualização. Os 14 testes da compilação passaram. O antisserrilhamento do perfil do jogador estava desligado e foi mantido assim. A corrida de teste cobriu a largada.
+
+[Notas oficiais da revisão](https://github.com/snicolast/SegaRally2Native/blob/fe744af080afdb449cc4b35cce308b05237eb40a/news.txt)
+
+
