@@ -2,6 +2,13 @@
 
 Perfil de referência para jogar Nico SR2 com o Proton 11.0 no Bazzite. Use sua própria cópia de srally2.zip com o [projeto original](https://github.com/snicolast/SegaRally2Native). Compile no Windows e copie para o Ally o executável e as pastas de dados e recursos da mesma revisão. Adicione o executável à biblioteca Steam como jogo não Steam e selecione o Proton nas propriedades de compatibilidade. Antes de substituir uma compilação existente, faça uma cópia das pastas save e achievements e preserve o atalho e o prefixo Proton utilizados.
 
+## Atualização de 22/11/2026 — 02345688
+
+A instalação passou da revisão fe744af0 para 02345688. O **SELECT CAR** agora tem os oito carros do arcade: o Toyota Celica e o Lancia Delta, escondidos na ROM, entraram na fileira em V, quatro de cada lado, na PC Edition e na Arcade Original. Entrou um **formato de telemetria OGS-TS** ao lado do formato DiRT Rally (OPTIONS > EXPERIENCE > EXPERIMENTAL). A pista **FOREST** ganhou co-piloto, tempos próprios na Practice e as extensões de tempo nas placas CHECK POINT. Duas correções visuais: a caixa no canto da imagem START!! a partir da segunda corrida e os textos herdados de Star Wars Trilogy e Lost World, que saíram. O jogo não verifica mais atualizações sozinho.
+
+No Ally, o atalho abriu em 1920×1080 com 5/14 conquistas, Very Easy, Special e km/h preservados; rodei o Deserto com o Lancia Stratos (227 km/h) e a opção TELEMETRY FORMAT aparece na tela de EXPERIENCE. A instalação foi conferida por SHA-256 (261 arquivos): 10 substituídos, 4 removidos e os 48 arquivos de save e configuração preservados. Os 14 testes passaram.
+
+[Notas oficiais da revisão](https://github.com/snicolast/SegaRally2Native/blob/02345688270b7da4ffad013c8e3fd9c962198111/news.txt)
 ## Atualização de 21/11/2026 — fe744af0
 
 A instalação passou da revisão 5b9b81e8 para fe744af0 do Nico SR2. A quinta pista de Practice, Forest, é um protótipo recuperado da ROM. A revisão corrige sombras e iluminação nessa pista, marcas dos pneus e efeitos de fogo e luz. A vibração acompanha piso, derrapagens e aterrissagens. O menu permite ampliar a distância de objetos até 250 m, mudar a posição do HUD e ativar telemetria UDP experimental. O projeto acrescentou FXAA nas GPUs sem DLSS e reduziu o custo da oclusão ambiente.
