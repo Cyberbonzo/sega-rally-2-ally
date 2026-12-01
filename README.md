@@ -2,6 +2,12 @@
 
 Perfil de referência para jogar Nico SR2 com o Proton 11.0 no Bazzite. Use sua própria cópia de srally2.zip com o [projeto original](https://github.com/snicolast/SegaRally2Native). Compile no Windows e copie para o Ally o executável e as pastas de dados e recursos da mesma revisão. Adicione o executável à biblioteca Steam como jogo não Steam e selecione o Proton nas propriedades de compatibilidade. Antes de substituir uma compilação existente, faça uma cópia das pastas save e achievements e preserve o atalho e o prefixo Proton utilizados.
 
+## Aviso de atualização no jogo
+
+Na adaptação do Ally, **Options > Display > Updates > Check for Updates** controla o aviso. A verificação fica ligada por padrão nas duas edições. Na abertura pela Steam, o atalho compara a revisão instalada com a do projeto no GitHub. Quando elas diferem, o jogo mostra **Update Available** com a revisão disponível.
+
+Para reproduzir na revisão `0f472d0f`, aplique `git apply game-update-notice.patch` à árvore oficial e recompile com sua própria ROM. A instalação descrita aqui usa `check-update.py` e `jogar.sh` ao lado de `install-verification.json`, cujo campo `executable_commit` identifica a revisão oficial compilada. Ao compilar uma revisão futura, confira a aplicação do patch e atualize esse campo. A consulta usa o Python e o curl do Bazzite. Uma falha de rede permite que o jogo abra normalmente.
+
 ## Atualização de 01/12/2026 — 0f472d0f
 
 A revisão passou nos 14 testes de compilação. A instalação no Ally foi conferida por SHA-256 para os 313 arquivos do jogo. As pastas de progresso e configurações foram copiadas antes da troca.
