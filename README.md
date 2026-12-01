@@ -2,6 +2,16 @@
 
 Perfil de referência para jogar Nico SR2 com o Proton 11.0 no Bazzite. Use sua própria cópia de srally2.zip com o [projeto original](https://github.com/snicolast/SegaRally2Native). Compile no Windows e copie para o Ally o executável e as pastas de dados e recursos da mesma revisão. Adicione o executável à biblioteca Steam como jogo não Steam e selecione o Proton nas propriedades de compatibilidade. Antes de substituir uma compilação existente, faça uma cópia das pastas save e achievements e preserve o atalho e o prefixo Proton utilizados.
 
+## Atualização de 01/12/2026 — 0f472d0f
+
+A revisão passou nos 14 testes de compilação. A instalação no Ally foi conferida por SHA-256 para os 313 arquivos do jogo. As pastas de progresso e configurações foram copiadas antes da troca.
+
+PC Edition e Arcade Original guardam a proporção da tela separadamente. Para usar widescreen no Arcade Original, selecione 16:9 nesse perfil. Na instalação testada foi preciso trocar apenas a proporção na seção `[arcade]` de `save/settings.ini`, com o jogo fechado. Depois de reabrir pela Steam, a corrida em Desert preencheu a tela de 1920×1080, com o Ford Escort WRC a 227 km/h. A tabela de estatísticas e os desbloqueios anteriores foram conferidos depois do teste.
+
+O atalho direto pelo Proton abre o executável. O projeto publica as notícias em `news.txt` e delega a verificação de atualizações ao NicoLauncher.
+
+[Notas desta revisão](https://github.com/snicolast/SegaRally2Native/blob/0f472d0f538bcd3ae137b147c1b64d9325a5210a/news.txt)
+
 ## Atualização de 22/11/2026 — 02345688
 
 A instalação passou da revisão fe744af0 para 02345688. O **SELECT CAR** agora tem os oito carros do arcade: o Toyota Celica e o Lancia Delta, escondidos na ROM, entraram na fileira em V, quatro de cada lado, na PC Edition e na Arcade Original. Entrou um **formato de telemetria OGS-TS** ao lado do formato DiRT Rally (OPTIONS > EXPERIENCE > EXPERIMENTAL). A pista **FOREST** ganhou co-piloto, tempos próprios na Practice e as extensões de tempo nas placas CHECK POINT. Duas correções visuais: a caixa no canto da imagem START!! a partir da segunda corrida e os textos herdados de Star Wars Trilogy e Lost World, que saíram. O jogo não verifica mais atualizações sozinho.
