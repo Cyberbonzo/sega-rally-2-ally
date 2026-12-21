@@ -6,7 +6,7 @@ Perfil de referência para jogar Nico SR2 com o Proton 11.0 no Bazzite. Use sua 
 
 Na adaptação do Ally, **Options > Display > Updates > Check for Updates** controla o aviso. A verificação fica ligada por padrão nas duas edições. Na abertura pela Steam, o atalho compara a revisão instalada com a do projeto no GitHub. Quando elas diferem, o jogo mostra **Update Available** com a revisão disponível.
 
-Para reproduzir na revisão `0f472d0f`, aplique `git apply game-update-notice.patch` à árvore oficial e recompile com sua própria ROM. A instalação descrita aqui usa `check-update.py` e `jogar.sh` ao lado de `install-verification.json`, cujo campo `executable_commit` identifica a revisão oficial compilada. Ao compilar uma revisão futura, confira a aplicação do patch e atualize esse campo. A consulta usa o Python e o curl do Bazzite. Uma falha de rede permite que o jogo abra normalmente.
+Para reproduzir na revisão `70fe3062`, aplique `git apply game-update-notice.patch` à árvore oficial e recompile com sua própria ROM. A instalação descrita aqui usa `check-update.py` e `jogar.sh` ao lado de `install-verification.json`, cujo campo `executable_commit` identifica a revisão oficial compilada. Ao compilar uma revisão futura, confira a aplicação do patch e atualize esse campo. A consulta usa o Python e o curl do Bazzite. Uma falha de rede permite que o jogo abra normalmente.
 
 ## Atualização de 01/12/2026 — 0f472d0f
 
@@ -33,4 +33,10 @@ No Ally, o atalho existente abriu em 1920×1080. O menu mostrou Very Easy, Speci
 
 [Notas oficiais da revisão](https://github.com/snicolast/SegaRally2Native/blob/fe744af080afdb449cc4b35cce308b05237eb40a/news.txt)
 
+## Revisão 70fe3062 no Ally
 
+O SEGA Rally 2 Native foi compilado com o aviso de atualização local e testado pelo seletor da SEGA Rally Collection. Os 16 testes passaram. A instalação validou 314 arquivos e preservou os 60 arquivos em save e os três em achievements. Na largada de Desert, o Ford Escort WRC automático acelerou com RT e o painel mostrou 55 km/h. A abertura já não mostrou o aviso da revisão instalada.
+
+A edição PC ganhou modo foto pelo clique no analógico direito, F8 ou menu de pausa. A tela dividida para dois jogadores é experimental. A revisão também ajusta a visibilidade dos rivais nas laterais, o volume da música no menu e a localização dos saves ao iniciar de outra pasta. Os testes no Ally cobriram o modo Arcade individual.
+
+[Notas oficiais](https://github.com/snicolast/SegaRally2Native/blob/70fe3062ae0f547287e7651f0da0c91d6720d869/news.txt)
